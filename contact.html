@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Keel Studio</title>
+  <meta name="description" content="Get in touch with Keel Studio for commissions, trade enquiries, or workshop visits. Based in Hackney Wick, East London.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader"><div class="loader__bar"></div></div>
+
+  <!-- Page Transition -->
+  <div class="page-transition"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Keel</a>
+      <ul class="nav__links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="studio.html" class="nav__link">Studio</a></li>
+        <li><a href="collection.html" class="nav__link">Collection</a></li>
+        <li><a href="journal.html" class="nav__link">Journal</a></li>
+        <li><a href="contact.html" class="nav__link active">Contact</a></li>
+      </ul>
+      <button class="nav__toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- Contact Hero -->
+  <section class="contact-hero container">
+    <h1 class="t-heading reveal-up">Get in touch</h1>
+    <p class="t-body contact-hero__intro reveal-up">Whether you have a commission in mind, a trade enquiry, or you simply want to visit the workshop and see how we work -- we are always happy to talk. Drop us a line and we will get back to you within two working days.</p>
+  </section>
+
+  <!-- Contact Layout -->
+  <section class="contact-layout container section">
+    <div class="contact-layout__left">
+
+      <div class="contact-info__group reveal-up">
+        <h3>General enquiries</h3>
+        <p><a href="mailto:studio@keelstudio.co.uk">studio@keelstudio.co.uk</a></p>
+        <p><a href="tel:+442085334710">+44 (0)20 8533 4710</a></p>
+      </div>
+
+      <div class="contact-info__group reveal-up">
+        <h3>Workshop</h3>
+        <p>Unit 4, Swan Wharf<br>84 Wallis Road<br>London E9 5LN</p>
+      </div>
+
+      <div class="contact-info__group reveal-up">
+        <h3>Opening hours</h3>
+        <p>By appointment<br>Monday -- Friday, 9:00 -- 17:00</p>
+      </div>
+
+      <div class="contact-info__group reveal-up">
+        <h3>Follow</h3>
+        <p>
+          <a href="#">Instagram</a><br>
+          <a href="#">Pinterest</a><br>
+          <a href="#">LinkedIn</a>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="contact-layout__right">
+      <form class="contact-form">
+
+        <div class="form-group">
+          <input type="text" id="name" name="name" placeholder=" " required>
+          <label for="name">Your name</label>
+        </div>
+
+        <div class="form-group">
+          <input type="email" id="email" name="email" placeholder=" " required>
+          <label for="email">Email address</label>
+        </div>
+
+        <div class="form-group">
+          <input type="text" id="subject" name="subject" placeholder=" ">
+          <label for="subject">Subject</label>
+        </div>
+
+        <div class="form-group">
+          <textarea id="message" name="message" rows="6" placeholder=" " required></textarea>
+          <label for="message">Your message</label>
+        </div>
+
+        <button type="submit" class="btn btn--filled">Send message</button>
+
+      </form>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="contact-map container">
+    <div class="img-reveal">
+      <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?w=1200&q=80" alt="Map of Hackney Wick, East London showing the location of Keel Studio" loading="lazy" style="filter:grayscale(1)">
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a href="index.html" class="nav__logo" style="display:block;margin-bottom:1.25rem">Keel</a>
+          <p class="footer__brand-text">Furniture and objects designed for spaces that value restraint. Handmade in our Hackney Wick workshop since 2016.</p>
+        </div>
+        <div>
+          <p class="footer__heading">Navigate</p>
+          <ul class="footer__links">
+            <li><a href="studio.html">Studio</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Follow</p>
+          <ul class="footer__links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Visit</p>
+          <ul class="footer__links">
+            <li><a href="#">Unit 4, Swan Wharf</a></li>
+            <li><a href="#">84 Wallis Road</a></li>
+            <li><a href="#">London E9 5LN</a></li>
+            <li><a href="#">By appointment</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>2024 Keel Studio. All rights reserved.</p>
+        <p>Design & craft, East London.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

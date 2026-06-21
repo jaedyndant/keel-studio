@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection — Keel Studio</title>
+  <meta name="description" content="The full Keel Studio collection. Furniture and objects designed and made in Hackney Wick, East London.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader"><div class="loader__bar"></div></div>
+
+  <!-- Page transition overlay -->
+  <div class="page-transition"></div>
+
+  <!-- Cursor -->
+  <div class="cursor"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">Keel Studio</a>
+      <button class="nav__toggle" aria-label="Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav__links">
+        <li><a href="index.html" class="nav__link">Home</a></li>
+        <li><a href="studio.html" class="nav__link">Studio</a></li>
+        <li><a href="collection.html" class="nav__link active">Collection</a></li>
+        <li><a href="journal.html" class="nav__link">Journal</a></li>
+        <li><a href="contact.html" class="nav__link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Collection Hero -->
+  <section class="collection-hero container">
+    <h1 class="t-heading reveal-up">Collection</h1>
+    <p class="t-body collection-hero__intro reveal-up">
+      Each piece in our current range is designed and built at our Hackney Wick workshop. Solid timber, considered metalwork, and honest joinery — furniture and objects shaped for daily use and long life.
+    </p>
+  </section>
+
+  <!-- Filter Bar -->
+  <div class="collection-filters container">
+    <button data-filter="all" class="active">All</button>
+    <button data-filter="seating">Seating</button>
+    <button data-filter="tables">Tables</button>
+    <button data-filter="storage">Storage</button>
+    <button data-filter="lighting">Lighting</button>
+    <button data-filter="objects">Objects</button>
+  </div>
+
+  <!-- Product Grid -->
+  <section class="section--compact">
+    <div class="collection-grid container stagger">
+
+      <!-- 1. Arc Chair -->
+      <div class="product-card" data-category="seating" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=600&q=80" alt="Arc Chair" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Arc Chair</h3>
+        <p class="product-card__price">&pound;1,850</p>
+      </div>
+
+      <!-- 2. Low Arc Chair -->
+      <div class="product-card" data-category="seating" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&q=80" alt="Low Arc Chair" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Low Arc Chair</h3>
+        <p class="product-card__price">&pound;1,650</p>
+      </div>
+
+      <!-- 3. Span Table (New) -->
+      <div class="product-card" data-category="tables" style="transition: opacity 0.4s, transform 0.4s;">
+        <span class="product-card__tag">New</span>
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1611269154421-4e27233ac5c7?w=600&q=80" alt="Span Table" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Span Table</h3>
+        <p class="product-card__price">&pound;3,200</p>
+      </div>
+
+      <!-- 4. Fold Shelf -->
+      <div class="product-card" data-category="storage" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1532372576444-dda954194ad0?w=600&q=80" alt="Fold Shelf" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Fold Shelf</h3>
+        <p class="product-card__price">&pound;1,400</p>
+      </div>
+
+      <!-- 5. Ridge Bookcase -->
+      <div class="product-card" data-category="storage" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1594620302200-9a762244a156?w=600&q=80" alt="Ridge Bookcase" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Ridge Bookcase</h3>
+        <p class="product-card__price">&pound;2,800</p>
+      </div>
+
+      <!-- 6. Still Lamp -->
+      <div class="product-card" data-category="lighting" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=600&q=80" alt="Still Lamp" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Still Lamp</h3>
+        <p class="product-card__price">&pound;680</p>
+      </div>
+
+      <!-- 7. Line Pendant -->
+      <div class="product-card" data-category="lighting" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1524484485831-a92ffc0de03f?w=600&q=80" alt="Line Pendant" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Line Pendant</h3>
+        <p class="product-card__price">&pound;520</p>
+      </div>
+
+      <!-- 8. Vessel -->
+      <div class="product-card" data-category="objects" style="transition: opacity 0.4s, transform 0.4s;">
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=600&q=80" alt="Vessel" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Vessel</h3>
+        <p class="product-card__price">&pound;280</p>
+      </div>
+
+      <!-- 9. Tray (New) -->
+      <div class="product-card" data-category="objects" style="transition: opacity 0.4s, transform 0.4s;">
+        <span class="product-card__tag">New</span>
+        <div class="product-card__image">
+          <img src="https://images.unsplash.com/photo-1572635148818-ef6fd45eb394?w=600&q=80" alt="Tray" loading="lazy">
+        </div>
+        <h3 class="product-card__title">Tray</h3>
+        <p class="product-card__price">&pound;160</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div>
+          <a href="index.html" class="nav__logo">Keel Studio</a>
+          <p class="footer__brand-text mt-md">Furniture and object design from our workshop in Hackney Wick, East London. Every piece made with intent.</p>
+        </div>
+        <div>
+          <h4 class="footer__heading">NAVIGATE</h4>
+          <ul class="footer__links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="studio.html">Studio</a></li>
+            <li><a href="collection.html">Collection</a></li>
+            <li><a href="journal.html">Journal</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">FOLLOW</h4>
+          <ul class="footer__links">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">VISIT</h4>
+          <ul class="footer__links">
+            <li><a href="#">Unit 4, Swan Wharf</a></li>
+            <li><a href="#">Dace Road</a></li>
+            <li><a href="#">London E3 2NQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Keel Studio. All rights reserved.</p>
+        <p>Design & craft, East London</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
